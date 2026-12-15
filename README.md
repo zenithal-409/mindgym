@@ -4,12 +4,12 @@
 
 **Train your brain like a muscle — a static, no-tracking training system for the mind.**
 
-[![Live site](https://img.shields.io/badge/live-site-2ea44f?logo=githubpages&logoColor=white)](https://adineo-cmd.github.io/mindgym/)
+[![Live site](https://img.shields.io/badge/live-site-2ea44f?logo=githubpages&logoColor=white)](https://zenithal-409.github.io/mindgym/)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Static site](https://img.shields.io/badge/static-site-2ea44f) ![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?logo=githubactions&logoColor=white)
 
-[![Stars](https://img.shields.io/github/stars/adineo-cmd/mindgym?style=flat&logo=github&label=stars)](https://github.com/adineo-cmd/mindgym/stargazers) [![Last commit](https://img.shields.io/github/last-commit/adineo-cmd/mindgym?style=flat)](https://github.com/adineo-cmd/mindgym/commits)
+[![Stars](https://img.shields.io/github/stars/zenithal-409/mindgym?style=flat&logo=github&label=stars)](https://github.com/zenithal-409/mindgym/stargazers) [![Last commit](https://img.shields.io/github/last-commit/zenithal-409/mindgym?style=flat)](https://github.com/zenithal-409/mindgym/commits)
 
-[Live site](https://adineo-cmd.github.io/mindgym/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
+[Live site](https://zenithal-409.github.io/mindgym/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
 
 </div>
 
@@ -79,7 +79,7 @@ src/raw/          source fragments for generated pages
 Every push to `main` builds the site and deploys it to GitHub Pages
 through `.github/workflows/deploy.yml`:
 
-**https://adineo-cmd.github.io/mindgym/**
+**https://zenithal-409.github.io/mindgym/**
 
 The output is fully static — no server, no database, no runtime environment
 variables.
@@ -87,4 +87,4 @@ variables.
 ## Sources
 
 Mental models are adapted from [Mental Models Box](https://www.mentalmodelsbox.com/);
-the training system is adapted from [OmniMind](https://adineo-cmd.github.io/personal/mind).
+the training system is adapted from [OmniMind](https://zenithal-409.github.io/personal/mind).
