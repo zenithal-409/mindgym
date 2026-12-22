@@ -8,10 +8,10 @@
   const { esc } = window;
 
   const CATS = {
-    cortex: { name: "The cortex", color: "#2437FF", blurb: "The wrinkled outer wrap — planning, language, sight, and self-control. The newest and most 'you' part." },
-    deep: { name: "The deep structures", color: "#D6336C", blurb: "The ancient core underneath — memory, fear, habits, hormones, motivation. Fast, powerful, older than words." },
-    base: { name: "The base", color: "#0E9384", blurb: "The brainstem and cerebellum — breathing, alertness, precision. You can't reason with it; you train it through the body." },
-    networks: { name: "The networks", color: "#E89700", blurb: "Regions working as systems — the bridge between hemispheres and the daydreaming network that consolidates it all." },
+    cortex: { name: "The cortex", color: "#4f4f4f", blurb: "The wrinkled outer wrap — planning, language, sight, and self-control. The newest and most 'you' part." },
+    deep: { name: "The deep structures", color: "#666666", blurb: "The ancient core underneath — memory, fear, habits, hormones, motivation. Fast, powerful, older than words." },
+    base: { name: "The base", color: "#7d7d7d", blurb: "The brainstem and cerebellum — breathing, alertness, precision. You can't reason with it; you train it through the body." },
+    networks: { name: "The networks", color: "#949494", blurb: "Regions working as systems — the bridge between hemispheres and the daydreaming network that consolidates it all." },
   };
 
   const ANATOMY = [

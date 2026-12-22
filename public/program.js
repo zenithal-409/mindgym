@@ -19,7 +19,7 @@
     t.setAttribute("role", "tab");
     t.dataset.kind = d.kind;
     t.dataset.idx = i;
-    t.style.setProperty("--tab-c", d.group ? groupById[d.group].color : "#17171A");
+    t.style.setProperty("--tab-c", d.group ? groupById[d.group].color : "#171717");
     t.innerHTML = `<span class="d">${d.day}</span><span class="n">${esc(d.name)}</span>`;
     t.addEventListener("click", () => selectDay(i));
     tabs.appendChild(t);
@@ -32,7 +32,7 @@
       t.setAttribute("aria-selected", String(i === j));
       t.tabIndex = i === j ? 0 : -1;
     });
-    const c = d.group ? groupById[d.group].color : "#2F9E44";
+    const c = d.group ? groupById[d.group].color : "#8a8a8a";
     panel.style.setProperty("--sc", c);
     panel.innerHTML = `
       <div class="split-panel-head">

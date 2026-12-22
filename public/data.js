@@ -1,14 +1,14 @@
 /* ============================================================
    THE MIND GYM — data
    Models adapted from mentalmodelsbox.com
-   Training system adapted from adineo-cmd.github.io/personal (OmniMind)
+   Training system adapted from zenithal-409.github.io/personal (OmniMind)
    ============================================================ */
 
 /* ---------- brain "muscle groups" ---------- */
 const GROUPS = [
   {
     id: "focus", name: "Focus & Attention", short: "Focus",
-    color: "#2437FF", ink: "#1B2AC4",
+    color: "#4f4f4f", ink: "#333333",
     tagline: "The ability to point your whole mind at one thing — and hold it there.",
     anatomy: "Attention works like a muscle: it fatigues with use, strengthens with training, and atrophies with doom-scrolling. Every deep-work session, every resisted notification is a rep. Modern life is an attention-destruction machine, so this muscle decides most of what you achieve.",
     weak: ["Reaching for the phone within seconds of boredom", "Rereading the same paragraph three times", "Every task takes forever because it's never the only task"],
@@ -31,7 +31,7 @@ const GROUPS = [
   },
   {
     id: "memory", name: "Memory", short: "Memory",
-    color: "#7C3AED", ink: "#6228C4",
+    color: "#5c5c5c", ink: "#3d3d3d",
     tagline: "Storing what matters and retrieving it when you need it.",
     anatomy: "Memory isn't a recording — it's a reconstruction, and it strengthens on retrieval, not on review. Every time you pull a fact out (rather than reread it), the path gets deeper. The pros don't have bigger brains; they have better filing systems.",
     weak: ["Names evaporate seconds after introductions", "Rereading notes constantly, retaining little", "Walking into rooms and forgetting why"],
@@ -54,7 +54,7 @@ const GROUPS = [
   },
   {
     id: "processing", name: "Processing Speed", short: "Processing",
-    color: "#0E9384", ink: "#0A6F64",
+    color: "#696969", ink: "#474747",
     tagline: "How fast and cleanly you think on your feet.",
     anatomy: "Processing speed is raw cognitive horsepower — how quickly you sort, calculate, rotate, and decide. It's the most 'trainable with drills' of all the muscles: timed mental math and pattern drills measurably shave milliseconds off your thinking within weeks.",
     weak: ["Needing forever to split a bill", "Losing the thread in fast conversations", "Feeling two steps behind in meetings"],
@@ -77,7 +77,7 @@ const GROUPS = [
   },
   {
     id: "learning", name: "Learning", short: "Learning",
-    color: "#2F9E44", ink: "#237A33",
+    color: "#767676", ink: "#515151",
     tagline: "The meta-muscle: how fast you can acquire every other skill.",
     anatomy: "Learning to learn is the highest-leverage skill in existence. The method beats the hours: deconstruct the skill, find the 20% that matters, encode it through multiple channels, then consolidate with sleep, spacing, and teaching. Cramming is junk food; this is meal planning.",
     weak: ["Buying courses, finishing few", "Highlighting everything, understanding little", "Starting strong, quitting at the plateau"],
@@ -100,7 +100,7 @@ const GROUPS = [
   },
   {
     id: "emotional", name: "Emotional Control", short: "Emotion",
-    color: "#D6336C", ink: "#AD2353",
+    color: "#838383", ink: "#5b5b5b",
     tagline: "Feeling everything, being run by nothing.",
     anatomy: "Emotions are data, not orders. This muscle is the gap between the impulse and the action — and it's trainable in seconds-scale drills. The physiology is on your side: an emotional wave crests in about 90 seconds if you don't feed it, and naming an emotion measurably turns its volume down.",
     weak: ["Sending the angry text (and regretting it)", "Absorbing everyone else's mood", "Spiraling at 2 a.m."],
@@ -123,7 +123,7 @@ const GROUPS = [
   },
   {
     id: "social", name: "Social Intelligence", short: "Social",
-    color: "#E89700", ink: "#A66A00",
+    color: "#909090", ink: "#656565",
     tagline: "Reading people accurately and connecting on purpose.",
     anatomy: "Every conversation is a workout. The trainable skills are concrete: building rapport fast, listening so people feel it, reading the gap between what's said and what's meant, and understanding what actually drives each person. Extroversion is not required — attention is.",
     weak: ["Forgetting everything about people five minutes later", "Conversations that never get past the weather", "Missing the subtext until the car ride home"],
@@ -146,7 +146,7 @@ const GROUPS = [
   },
   {
     id: "grit", name: "Grit & Resilience", short: "Grit",
-    color: "#E8590C", ink: "#BC420A",
+    color: "#9b9b9b", ink: "#6f6f6f",
     tagline: "The willingness muscle: doing the hard thing on the boring day.",
     anatomy: "Grit is not grinding forever — it's programmed discomfort plus fast recovery. You train it exactly like conditioning: voluntary stress in controlled doses, then rest. Note the difference from stupidity: quit criteria are defined in advance, so quitting is a decision, never a mood.",
     weak: ["Quitting at the first plateau", "New project every month, finished none", "Plans that need motivation to survive"],

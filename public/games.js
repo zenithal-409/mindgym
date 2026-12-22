@@ -15,7 +15,7 @@
 
   const GAME_GROUPS = [
     {
-      id: "focus", color: "#2437FF",
+      id: "focus", color: "#5a5a5a",
       blurb: "Games that demand one-pointed attention — inhibition under distraction, reaction control, and holding focus against interference.",
       games: [
         { name: "Human Benchmark", url: "https://humanbenchmark.com", platform: "Web", price: "Free", tag: "Test",
@@ -33,7 +33,7 @@
       ],
     },
     {
-      id: "memory", color: "#7C3AED",
+      id: "memory", color: "#676767",
       blurb: "Spacing, encoding, and retrieval practice disguised as play — plus raw memory tests for baselines.",
       games: [
         { name: "Anki", url: "https://apps.ankiweb.net", platform: "Desktop · Web · Android", price: "Free", tag: "Tool",
@@ -51,7 +51,7 @@
       ],
     },
     {
-      id: "processing", color: "#0E9384",
+      id: "processing", color: "#838383",
       blurb: "Speed drills with scores — typing, arithmetic, packing, and planning against the clock.",
       games: [
         { name: "Monkeytype", url: "https://monkeytype.com", platform: "Web", price: "Free", tag: "Trainer",
@@ -72,7 +72,7 @@
       ],
     },
     {
-      id: "learning", color: "#2F9E44",
+      id: "learning", color: "#8a8a8a",
       blurb: "Puzzles and practices that build real libraries — languages, chess patterns, vocabulary, knowledge.",
       games: [
         { name: "Lichess Puzzles", url: "https://lichess.org/training", platform: "Web · App", price: "Free", tag: "Puzzle",
@@ -93,7 +93,7 @@
       ],
     },
     {
-      id: "emotional", color: "#D6336C",
+      id: "emotional", color: "#757575",
       blurb: "Fewer games here by design — regulation trains better through practice, breath, and body. These are the free, evidence-based ones.",
       games: [
         { name: "Insight Timer", url: "https://insighttimer.com", platform: "Web · App", price: "Free tier", tag: "Tool",
@@ -108,7 +108,7 @@
       ],
     },
     {
-      id: "social", color: "#E89700",
+      id: "social", color: "#a8a8a8",
       blurb: "Party games are social-intelligence gyms: theory of mind, deception detection, and reading what people meant rather than said.",
       games: [
         { name: "Codenames", url: "https://codenames.game", platform: "Web", price: "Free", tag: "Game",
@@ -123,7 +123,7 @@
       ],
     },
     {
-      id: "grit", color: "#E8590C",
+      id: "grit", color: "#878787",
       blurb: "Games don't build grit — streaks, contracts, and commitments do. Free tools that gamify showing up.",
       games: [
         { name: "Habitica", url: "https://habitica.com", platform: "Web · App", price: "Free tier", tag: "Tracker",

@@ -6,8 +6,8 @@
   const { esc } = window;
 
   const CAT_COLOR = {
-    Core: "#2437FF", Performance: "#E8590C", Cognition: "#0E9384",
-    Foundation: "#7C3AED", Domains: "#2F9E44", Social: "#E89700",
+    Core: "#4f4f4f", Performance: "#5f5f5f", Cognition: "#6b6b6b",
+    Foundation: "#777777", Domains: "#838383", Social: "#909090",
   };
   const CAT_BLURB = {
     Core: "The fundamental trainable functions: attention, memory, learning, emotional regulation, awareness.",

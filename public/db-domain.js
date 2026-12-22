@@ -6,8 +6,8 @@
   const { esc } = window;
 
   const CAT_COLOR = {
-    Core: "#2437FF", Performance: "#E8590C", Cognition: "#0E9384",
-    Foundation: "#7C3AED", Domains: "#2F9E44", Social: "#E89700",
+    Core: "#5a5a5a", Performance: "#878787", Cognition: "#838383",
+    Foundation: "#676767", Domains: "#8a8a8a", Social: "#a8a8a8",
   };
 
   const slug = document.body.dataset.slug;
@@ -19,7 +19,7 @@
     return;
   }
 
-  const color = CAT_COLOR[d.category] || "#2437FF";
+  const color = CAT_COLOR[d.category] || "#5a5a5a";
   const total = d.subdomains.reduce((a, s) => a + s.techniques.length, 0);
   document.querySelector("[data-crumb-name]").textContent = d.name;
 
@@ -83,7 +83,7 @@
 
     <nav class="db-back"><a href="../database.html" class="btn btn-ghost">← All 30 domains</a></nav>
 
-    <p class="db-source">Source: adapted from <a href="https://adineo-cmd.github.io/personal/mind" target="_blank" rel="noopener">OmniMind</a> by adineo. The curated starter version of each muscle group lives in <a href="../gym.html">The Gym</a>.</p>`;
+    <p class="db-source">Source: adapted from <a href="https://zenithal-409.github.io/personal/mind" target="_blank" rel="noopener">OmniMind</a> by adineo. The curated starter version of each muscle group lives in <a href="../gym.html">The Gym</a>.</p>`;
 
   document.getElementById("expand-all").addEventListener("click", () => {
     root.querySelectorAll("details").forEach((dd) => (dd.open = true));
