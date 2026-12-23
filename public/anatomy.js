@@ -8,10 +8,10 @@
   const { esc } = window;
 
   const CATS = {
-    cortex: { name: "The cortex", color: "#4f4f4f", blurb: "The wrinkled outer wrap — planning, language, sight, and self-control. The newest and most 'you' part." },
-    deep: { name: "The deep structures", color: "#666666", blurb: "The ancient core underneath — memory, fear, habits, hormones, motivation. Fast, powerful, older than words." },
-    base: { name: "The base", color: "#7d7d7d", blurb: "The brainstem and cerebellum — breathing, alertness, precision. You can't reason with it; you train it through the body." },
-    networks: { name: "The networks", color: "#949494", blurb: "Regions working as systems — the bridge between hemispheres and the daydreaming network that consolidates it all." },
+    cortex: { name: "The cortex", color: "var(--anat-cortex)", blurb: "The wrinkled outer wrap — planning, language, sight, and self-control. The newest and most 'you' part." },
+    deep: { name: "The deep structures", color: "var(--anat-deep)", blurb: "The ancient core underneath — memory, fear, habits, hormones, motivation. Fast, powerful, older than words." },
+    base: { name: "The base", color: "var(--anat-base)", blurb: "The brainstem and cerebellum — breathing, alertness, precision. You can't reason with it; you train it through the body." },
+    networks: { name: "The networks", color: "var(--anat-networks)", blurb: "Regions working as systems — the bridge between hemispheres and the daydreaming network that consolidates it all." },
   };
 
   const ANATOMY = [
@@ -260,32 +260,56 @@
      DIAGRAM — numbered dots over a neutral brain silhouette
      ============================================================ */
   const SILHOUETTE = [
-    "M 80,150 C 62,118 78,84 118,68 C 158,52 222,48 260,70 C 277,80 272,102 252,114 C 220,132 180,138 150,150 C 120,162 96,164 80,150 Z",
-    "M 68,158 C 92,172 124,170 152,156 C 184,140 222,134 250,120 C 264,142 258,170 238,188 C 210,208 168,210 136,202 C 104,196 74,184 68,158 Z",
-    "M 268,72 C 306,56 356,64 384,92 C 402,112 398,142 378,154 C 348,170 308,168 282,150 C 262,136 262,104 268,72 Z",
-    "M 386,160 C 406,178 404,214 384,236 C 364,256 330,260 306,246 C 288,234 286,208 296,188 C 308,166 362,152 386,160 Z",
-    "M 262,162 C 288,152 312,164 314,188 C 315,210 294,224 270,218 C 250,212 240,172 262,162 Z",
-    "M 150,210 C 190,218 232,216 264,226 C 292,234 302,250 288,264 C 270,280 226,284 190,278 C 156,272 130,254 138,234 C 141,222 144,214 150,210 Z",
-    "M 318,242 C 344,230 376,238 388,260 C 398,280 388,304 364,312 C 340,320 314,310 306,288 C 300,270 306,250 318,242 Z",
-    "M 330,312 C 343,310 351,318 349,332 C 347,348 338,354 330,352 C 322,350 320,340 322,328 C 323,320 325,314 330,312 Z",
+    "M 84 238 C 46 218 34 172 52 134 C 68 88 108 52 166 34 C 224 16 296 20 354 50 C 400 74 434 116 444 164 C 452 202 438 236 408 254 C 386 267 360 266 340 256 C 310 280 266 290 224 282 C 184 286 144 276 116 258 C 104 250 94 244 84 238 Z",
+    "M 340 252 C 372 244 410 262 420 292 C 428 320 404 344 372 348 C 342 351 316 334 312 306 C 309 284 320 262 340 252 Z",
+    "M 268 276 C 288 272 306 282 312 300 C 320 326 312 354 292 368 C 278 376 260 370 256 354 C 250 330 252 300 268 276 Z",
+  ];
+
+  const FOLDS = [
+    "M 112 88 q 20 -16 46 -10",
+    "M 228 56 q 26 -12 52 0",
+    "M 366 96 q 18 8 26 26",
+    "M 122 186 q 22 -12 44 -4",
+    "M 252 122 q 20 -10 40 -2",
+    "M 352 204 q 16 6 22 20",
+    "M 170 268 q 18 10 38 10",
+    "M 206 46 q 12 -6 26 -4",
+    "M 84 150 q 12 -14 28 -16",
+    "M 392 142 q 12 10 14 28",
   ];
 
   const DOT_POS = {
-    pfc: [105, 148], acc: [188, 138], parietal: [310, 96], temporal: [182, 246], occipital: [368, 168],
-    insula: [158, 200], hippocampus: [264, 200], amygdala: [226, 224], basalganglia: [232, 162],
-    hypothalamus: [216, 252], pituitary: [234, 272], reward: [286, 238],
-    medulla: [330, 340], lc: [314, 300], cerebellum: [352, 272],
-    corpuscallosum: [238, 128], dmn: [128, 112],
+    pfc: [92, 136], acc: [150, 105], parietal: [306, 92], temporal: [162, 240], occipital: [408, 172],
+    insula: [210, 196], hippocampus: [248, 230], amygdala: [206, 274], basalganglia: [250, 156],
+    hypothalamus: [304, 228], pituitary: [286, 270], reward: [338, 196],
+    medulla: [282, 338], lc: [312, 298], cerebellum: [386, 312],
+    corpuscallosum: [218, 126], dmn: [120, 182],
   };
 
   const svgTag = "http://www.w3.org/2000/svg";
   const svg = document.getElementById("anatomy-svg");
   const caption = document.getElementById("anatomy-caption");
 
+  const legend = document.createElement("div");
+  legend.className = "anatomy-legend";
+  legend.setAttribute("aria-label", "Region groups");
+  legend.innerHTML = Object.entries(CATS).map(([id, cat]) => {
+    const count = ANATOMY.filter((a) => a.cat === id).length;
+    return `<span><i style="background:${cat.color}"></i>${esc(cat.name)} <b>${count}</b></span>`;
+  }).join("");
+  caption.after(legend);
+
   SILHOUETTE.forEach((dd) => {
     const p = document.createElementNS(svgTag, "path");
     p.setAttribute("d", dd);
     p.setAttribute("class", "anatomy-outline");
+    svg.appendChild(p);
+  });
+
+  FOLDS.forEach((dd) => {
+    const p = document.createElementNS(svgTag, "path");
+    p.setAttribute("d", dd);
+    p.setAttribute("class", "anatomy-fold");
     svg.appendChild(p);
   });
 
@@ -300,7 +324,7 @@
     g.setAttribute("role", "link");
     g.setAttribute("aria-label", `${a.name} — ${a.aka}. Jump to region.`);
     const c = CATS[a.cat].color;
-    g.innerHTML = `<circle cx="${x}" cy="${y}" r="11" fill="${c}" stroke="var(--paper)" stroke-width="2.5"/><text x="${x}" y="${y + 4}" text-anchor="middle" class="dot-num">${n}</text>`;
+    g.innerHTML = `<circle cx="${x}" cy="${y}" r="11" stroke="${c}" stroke-width="3.5"/><text x="${x}" y="${y + 4}" text-anchor="middle" class="dot-num">${n}</text>`;
     const say = () => { caption.textContent = `${n}. ${a.name} — ${a.aka}`; caption.style.color = c; };
     const quiet = () => { caption.textContent = "Hover a numbered region to identify it"; caption.style.color = ""; };
     g.addEventListener("mouseenter", say);
